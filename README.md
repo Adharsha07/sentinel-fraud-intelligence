@@ -6,16 +6,17 @@ A static investigator workbench for transaction triage. It combines explainable 
 
 ## Open the hosted demo
 
-After the GitHub Pages workflow completes, the demo will be available at:
+The live demo runs on GitHub Pages:
 
-[Sentinel Fraud Intelligence](https://adharsha07.github.io/ai-engineering-experiments/projects/fraud-intelligence/)
+[Sentinel Fraud Intelligence](https://adharsha07.github.io/sentinel-fraud-intelligence/)
 
 ## Run locally
 
 Requires Python 3.10+ for its built-in static file server; there are no package dependencies.
 
 ```sh
-cd projects/fraud-intelligence
+git clone https://github.com/Adharsha07/sentinel-fraud-intelligence.git
+cd sentinel-fraud-intelligence
 python3 -m http.server 8000
 ```
 
@@ -23,7 +24,7 @@ Open [http://127.0.0.1:8000](http://127.0.0.1:8000). Stop with `Ctrl+C`.
 
 ## QA
 
-Run `npm test` from this directory. The dependency-free Node test suite checks CSV schema and records, risk explanations and policy matching, that post-transaction dispute outcomes do not affect scores, and the shared data-loading/table-row rendering helpers. GitHub Actions runs the same command on pushes and pull requests that change this project or its QA workflow. These checks cover demo behavior and data shape; they do not validate fraud prediction quality or production use.
+Run `npm test` from the repository root. The dependency-free Node test suite checks CSV schema and records, risk explanations and policy matching, that post-transaction dispute outcomes do not affect scores, and the shared data-loading/table-row rendering helpers. GitHub Actions runs the same command on every push and pull request. These checks cover demo behavior and data shape; they do not validate fraud prediction quality or production use.
 
 ## What you can try
 

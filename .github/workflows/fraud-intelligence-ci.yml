@@ -2,13 +2,7 @@ name: Fraud intelligence demo QA
 
 on:
   push:
-    paths:
-      - 'projects/fraud-intelligence/**'
-      - '.github/workflows/fraud-intelligence-ci.yml'
   pull_request:
-    paths:
-      - 'projects/fraud-intelligence/**'
-      - '.github/workflows/fraud-intelligence-ci.yml'
 
 permissions:
   contents: read
@@ -25,4 +19,3 @@ jobs:
           node-version: 22
       - name: Run fraud demo QA suite
         run: npm test
-        working-directory: projects/fraud-intelligence
